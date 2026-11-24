@@ -1,0 +1,4 @@
+.env
+reports/
+.notified.json
+__pycache__/
